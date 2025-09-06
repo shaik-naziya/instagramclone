@@ -1,0 +1,43 @@
+
+body{
+    font-family: sans-serif;
+}
+.logopart{
+    width: 100%;
+    height: 30px;
+    /* border: 1px solid; */
+    margin-left: 25px;
+}
+.LogoImg{
+    width: 50%;
+    margin-left: 25px;
+    margin-top: 30px;
+}
+.navLinkPart{
+    display: flex;
+    flex-direction: column;
+    margin-top: 42px;
+}
+.navLink{
+    display: flex;
+    align-items: center;
+    border-radius: 5px;
+    height: 65px;
+    cursor: pointer;
+    margin-bottom: 5px;
+    &:hover{
+        background-color: #ededed;
+    }
+}
+.navName{
+    font-weight: 400;
+    font-size: 22px;
+}
+.Profileimg{
+    width: 30px;
+    border-radius: 50%;
+    margin-right: 20px;
+}
+.belowPart{
+    margin-top: 20px;
+}

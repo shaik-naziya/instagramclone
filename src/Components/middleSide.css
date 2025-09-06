@@ -1,0 +1,174 @@
+.middleHome{
+    width: 100%;
+    /* border: 1px solid; */
+    padding: 10px 50px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.storyBlock{
+    width: 790px;
+    height :140px;
+    align-items: center;
+    display: flex;
+    gap: 35px;
+    overflow-x: auto;
+}
+.storyBlock::-webkit-scrollbar{
+    display: none;
+}
+.storyParticular{
+    width: 100px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.imageDiv{
+    width: 100px;
+    height: 100px;
+    border-radius: 100%;
+    display: flex;
+    padding: 2px;
+    border: 5px solid purple;
+}
+.statusImg{
+    width: 100%;
+    height: 100px;
+    border-radius: 100%;
+}
+.profileImg{
+    font-size: 15px;
+}
+
+/*----------------------*/
+.postSection{
+    /* border: 1px solid; */
+    width: 70%;
+    margin-top: 30px;
+    
+}
+.post{
+    width: 100%;
+    padding-bottom: 30px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #999999;
+}
+.postInfo{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 0;
+    /* justify-content: center; */
+}
+.postInfoImg{
+    width: 45px;
+    height: 49px;
+    border-radius: 100%;
+    
+}
+.postInfoUser{
+    font-size: 20px;
+    font-weight: 600;
+}
+.timingInfo{
+    color: #999999;
+    font-size: 17px;
+}
+.postImg{
+    width: 100%;
+    height: 600px;
+}
+.iconBlock{
+    width: 100%;
+    padding: 5px 0;
+    display: flex;
+    justify-content: space-between;
+}
+.leftIcon{
+    display: flex;
+    gap: 20px;
+}
+.likeSection{
+    width: 100%;
+}
+.imgesLikes{
+    position: relative;
+}
+.likeImg{
+    width: 35px;
+    height: 35px;
+    border-radius: 100%;
+    position: absolute;
+}
+.likeImg2{
+    width: 35px;
+    height: 35px;
+    border-radius: 100%;
+    position: absolute;
+    left: 3%;
+}
+.noOfLikes{
+    position: absolute;
+    font-size: 23px;
+    font-weight: 600px;
+    margin-left: 60px;
+}
+.postAbout{
+    width: 100%;
+    display: flex;
+    margin-top: 45px;
+}
+.postAboutName{
+    font-size: 20px;
+    font-weight: 600;
+}
+.commentInfo{
+    margin-left: 15px;
+    font-size: 20px;
+}
+.noOfComments{
+    margin-top: 8px;
+    color: #999999;
+    font-size: 20px;
+}
+.addComment{
+     margin-top: 8px;
+    color: #999999;
+    font-size: 20px;
+}
+.mobileTopBar{
+    display: none;
+}
+
+@media screen and (min-width:920px) and (max-width:1140px)  {
+    .middleHome{
+    width: 100%;
+    padding: 0px 1px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.storyBlock{
+    width: 100vw;
+}
+.postSection{
+    width: 100%;
+}
+.mobileTopBar{
+    width: 100%;
+    display: inline;
+    padding: 0 20px;
+}
+.instaLogoMobile{
+    width: 103px;
+    margin: 0 20px;
+}
+}
